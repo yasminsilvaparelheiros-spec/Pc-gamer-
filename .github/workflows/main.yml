@@ -1,0 +1,18 @@
+Windows10-Gamer-RDP/
+├── README.md
+├── LICENSE
+├── .gitignore
+├── docs/
+│   ├── instalacao.md
+│   ├── seguranca.md
+│   └── requisitos.md
+├── scripts/
+│   ├── enable-rdp.ps1
+│   ├── firewall-rdp.ps1
+│   ├── create-user.ps1
+│   └── disable-rdp.ps1
+├── vm/
+│   ├── Windows10-Gamer.vbox
+│   └── configuracao.md
+└── assets/
+    └── logo.png
